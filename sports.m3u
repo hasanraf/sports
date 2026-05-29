@@ -57,6 +57,35 @@ https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd/smil:dubaisportshd.smil/chunk
 #EXTINF:-1 tvg-id="Sports" tvg-name="Moto Racing" tvg-logo="https://i.postimg.cc/pdDTZFjr/image.png" group-title="Sports",Moto Racing
 https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/motorracing/master.m3u8
 
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/omansports.om",Oman Sports
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist_b900000.m3u8
+
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/cricketgold.tv",Cricket Gold
+https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
+
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/speedsport.tv",Speed Sport 1
+https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/sharjasports.tv",Sharja Sports
+https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/nbcsports.com",NBC Sports
+https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/ddindia.gov.in",DD Sports
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index_3.m3u8
+
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/junglebook.tv",Sony 10 Sports 1
+https://sm-monirul.top/Toffee/live.php?id=abc6677968ef&e=.m3u8
+
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/junglebook.tv",Sony Sports 2
+https://sm-monirul.top/Toffee/live.php?id=43dcec1011e7&e=.m3u8
+
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/junglebook.tv",Euro Sports
+https://sm-monirul.top/Toffee/live.php?id=258468998307&e=.m3u8
+
+#EXTINF:-1 tvg-logo="https://logo.clearbit.com/junglebook.tv",Sony Ten Cricket
+https://sm-monirul.top/Toffee/live.php?id=f76c7eb00da0&e=.m3u8
 #EXTINF:-1 tvg-id="Sports" tvg-name="Sports Connect" tvg-logo="https://i.postimg.cc/pdDTZFjr/image.png" group-title="Sports",Sports Connect
 https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/sportstak/SPORTSTAK_SCTE.m3u8
 
